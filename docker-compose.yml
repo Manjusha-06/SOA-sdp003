@@ -63,6 +63,7 @@ services:
     ports:
       - "7001:2001"
     environment:
+      JWT_SECRET: ${JWT_SECRET}
       EUREKA_INSTANCE_STATUSPAGEURL: http://localhost:7001/actuator/info
     depends_on:
       eureka-server:
