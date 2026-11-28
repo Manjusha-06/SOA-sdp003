@@ -1,0 +1,14 @@
+
+# Eclipse metadata
+.metadata/
+.settings/
+.project
+.classpath
+
+# Java build output
+target/
+build/
+
+# IntelliJ
+.idea/
+*.iml
